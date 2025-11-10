@@ -1,0 +1,59 @@
+body {
+    background-color: blue;
+    background: url("backgtorusfn.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+div {
+    width: 500px;
+    height: 200px;
+    background-color: aquamarine;
+}
+
+#div1 {
+    background: linear-gradient(red, green, blue);
+}
+
+#div2 {
+    background: linear-gradient(to left, red, yellow, orange);
+}
+
+#div3 {
+    background: linear-gradient(to right, pink, purple, magenta);
+}
+
+#div4 {
+    background: linear-gradient(to top right, red, green, yellow);
+}
+
+#div5 {
+    background: radial-gradient(red, green, blue, pink);
+}
+
+@keyframes examples {
+    0% {
+        background-color: brown;
+    }
+
+    25% {
+        background-color: green
+    }
+
+    50% {
+        background-color: pink;
+    }
+
+    75% {
+        background-color: red;
+    }
+}
+
+#div6 {
+    background-color: brown;
+    animation-name: examples;
+    animation-duration: 4s;
+
+}
